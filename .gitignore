@@ -22,4 +22,5 @@ logs/
 # picks this folder as a destination (the app refuses it too)
 *.md
 !README.md
+!CLAUDE.md
 .wa-*.tmp
